@@ -3220,5 +3220,23 @@
     "actual_winner": "CAR",
     "correct": false,
     "logged_at": "2026-12-02T07:41:35Z"
+  },
+  {
+    "model_id": "nfl_logreg_v1",
+    "sport": "NFL",
+    "model_version": "nfl_logreg_v1-2025stats",
+    "season": 2026,
+    "week": 13,
+    "game_id": "2026_13_KC_LA",
+    "gameday": "2026-12-03",
+    "home_team": "LA",
+    "away_team": "KC",
+    "home_score": 10.0,
+    "away_score": 17.0,
+    "home_win_prob": 0.7595,
+    "predicted_winner": "LA",
+    "actual_winner": "KC",
+    "correct": false,
+    "logged_at": "2026-12-04T18:50:20Z"
   }
 ]
