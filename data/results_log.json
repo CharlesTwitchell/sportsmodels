@@ -3742,5 +3742,23 @@
     "actual_winner": "JAX",
     "correct": true,
     "logged_at": "2026-12-16T04:41:15Z"
+  },
+  {
+    "model_id": "nfl_logreg_v1",
+    "sport": "NFL",
+    "model_version": "nfl_logreg_v1-2025stats",
+    "season": 2026,
+    "week": 15,
+    "game_id": "2026_15_SF_LAC",
+    "gameday": "2026-12-17",
+    "home_team": "LAC",
+    "away_team": "SF",
+    "home_score": 21.0,
+    "away_score": 31.0,
+    "home_win_prob": 0.4733,
+    "predicted_winner": "SF",
+    "actual_winner": "SF",
+    "correct": true,
+    "logged_at": "2026-12-18T16:06:41Z"
   }
 ]
